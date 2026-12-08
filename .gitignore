@@ -28,3 +28,6 @@ public/atom.xml
 
 # valaxy rss
 public/feed.json
+
+# valaxy generated route types
+.valaxy/route-map.d.ts
