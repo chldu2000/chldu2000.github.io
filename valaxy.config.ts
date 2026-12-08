@@ -1,43 +1,27 @@
-import { defineValaxyConfig } from 'valaxy'
-import type { UserThemeConfig } from 'valaxy-theme-yun'
+import type { ThemeConfig } from 'valaxy-theme-mei'
 import { addonTwikoo } from 'valaxy-addon-twikoo'
-
-// add icons what you will need
-const safelist = [
-  'i-ri-home-line',
-]
+import { defineValaxyConfig } from 'valaxy'
 
 /**
  * User Config
  */
-export default defineValaxyConfig<UserThemeConfig>({
+export default defineValaxyConfig<ThemeConfig>({
   // site config see site.config.ts
 
-  theme: 'yun',
+  theme: 'mei',
 
   themeConfig: {
-    banner: {
-      enable: true,
-      title: '愚人而已',
-      cloud: {
-        enable: true,
-      },
+    field: {
+      matter: { link: '/projects' },
+      energy: { link: '/about' },
+      information: { link: '/posts' },
     },
 
-    pages: [
-      {
-        name: '我的小伙伴们',
-        url: '/links/',
-        icon: 'i-ri-genderless-line',
-        color: 'dodgerblue',
-      },
-      // {
-      //   name: '喜欢的女孩子',
-      //   url: '/girls/',
-      //   icon: 'i-ri-women-line',
-      //   color: 'hotpink',
-      // },
-    ],
+    posts: {
+      excerpt: 'reveal',
+      landauer: true,
+      links: [{ text: '友链', link: '/links' }],
+    },
 
     footer: {
       since: 2020,
@@ -46,14 +30,11 @@ export default defineValaxyConfig<UserThemeConfig>({
         icp: '',
       },
     },
-
   },
-
-  unocss: { safelist },
 
   addons: [
     addonTwikoo({
-      envId: 'https://twikoo.afool.top/'
+      envId: 'https://twikoo.afool.top/',
     }),
   ],
 })
