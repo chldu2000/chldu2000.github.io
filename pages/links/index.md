@@ -4,11 +4,10 @@ date: 2021-07-10 23:36:31
 keywords: 链接
 description: 有点意思哦
 comments: true
-links: https://afool.top/links.json
+layout: links
+links: /links.json
 random: true
 ---
-
-<YunLinks :links="frontmatter.links" :random="frontmatter.random" />
 
 ## 说明
 
@@ -22,7 +21,6 @@ avatar: # 头像地址
 name: # 昵称
 blog: # 站点名称
 desc: # 一句中二与否都可以的描述
-color: # 代表色，格式如："#0078e7" 
 ```
 
 我的友链信息：
@@ -33,6 +31,5 @@ avatar: https://afool.top/images/avatar.png
 name: chldu2000
 blog: 愚人而已
 desc: 以愚者之名攀上顶峰
-color: "#00d5ff"
 ```
 
