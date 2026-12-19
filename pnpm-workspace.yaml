@@ -3,4 +3,4 @@ allowBuilds:
   esbuild: true
   vue-demi: false
 minimumReleaseAgeExclude:
-  - valaxy-theme-mei@0.1.2 || 0.1.3
+  - valaxy-theme-mei@0.1.2 || 0.1.3 || 0.1.4

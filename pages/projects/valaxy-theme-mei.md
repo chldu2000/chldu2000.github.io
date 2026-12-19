@@ -10,6 +10,7 @@ repo: https://github.com/chldu2000/valaxy-theme-mei
 tags:
   - Vue
   - Valaxy
+comments: false
 ---
 
 这个博客现在用的主题，由我自己（和 Claude）写的 Valaxy 主题。
